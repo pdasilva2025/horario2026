@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horarios – IE Sagrado Corazón de Jesús</title>
+
+  <style>
+    /* ===== BASE ===== */
+    body{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      background:#f4f6f9;
+      margin:0;
+      padding:12px;
+      color:#1f2937;
+    }
+
+    h1{
+      font-size:20px;
+      text-align:center;
+      margin:10px 0 16px;
+    }
+
+    h2{
+      font-size:17px;
+      margin:12px 0;
+      text-align:center;
+    }
+
+    /* ===== TABS ===== */
+    .tabs{
+      display:flex;
+      gap:8px;
+      margin-bottom:16px;
+    }
+
+    .tab{
+      flex:1;
+      padding:12px 6px;
+      border-radius:10px;
+      background:#e5e7eb;
+      cursor:pointer;
+      font-weight:600;
+      text-align:center;
+      font-size:14px;
+      user-select:none;
+    }
+
+    .tab.active{
+      background:#2563eb;
+      color:#fff;
+    }
+
+    /* ===== PANELS ===== */
+    .panel{display:none}
+    .panel.active{display:block}
+
+    /* ===== TABLE RESPONSIVE ===== */
+    .table-wrap{
+      width:100%;
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin-bottom:16px;
+      border-radius:12px;
+    }
+
+    table{
+      width:100%;
+      min-width:780px; /* fuerza scroll en celular */
+      border-collapse:collapse;
+      background:#fff;
+      box-shadow:0 4px 10px rgba(0,0,0,.08);
+    }
+
+    th,td{
+      border:1px solid #e5e7eb;
+      padding:8px;
+      text-align:center;
+      font-size:13px;
+      white-space:nowrap;
+    }
+
+    th{
+      background:#2563eb;
+      color:#fff;
+      font-weight:600;
+    }
+
+    th small{
+      font-weight:400;
+      font-size:11px;
+    }
+
+    .descanso{
+      background:#fde68a !important;
+      color:#92400e !important;
+      font-weight:600;
+    }
+
+    /* ===== NOTE ===== */
+    .note{
+      background:#ecfeff;
+      border-left:4px solid #06b6d4;
+      padding:10px;
+      border-radius:8px;
+      font-size:13px;
+    }
+
+    /* ===== EXTRA MOBILE ===== */
+    @media (max-width: 480px){
+      h1{font-size:18px}
+      h2{font-size:16px}
+      .tab{font-size:13px}
+      th,td{font-size:12px;padding:6px}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Horarios Académicos 2026</h1>
+
+<div class="tabs">
+  <div class="tab active" onclick="showPanel('g804', this)">Grado 804</div>
+  <div class="tab" onclick="showPanel('profe', this)">Profesor</div>
+  <div class="tab" onclick="showPanel('horas', this)">Horas</div>
+</div>
+
+<!-- ===== GRADO 804 ===== -->
+<div id="g804" class="panel active">
+  <h2>Horario Grado 804</h2>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Día</th>
+        <th>1<br><small>6:30–7:25</small></th>
+        <th>2<br><small>7:25–8:20</small></th>
+        <th>3<br><small>8:20–9:15</small></th>
+        <th class="descanso">Descanso<br><small>9:15–9:45</small></th>
+        <th>4<br><small>9:45–10:40</small></th>
+        <th>5<br><small>10:40–11:35</small></th>
+        <th>6<br><small>11:35–12:30</small></th>
+      </tr>
+      <tr><td>Lunes</td><td>Inglés</td><td>Inglés</td><td>C. Naturales</td><td></td><td>C. Naturales</td><td>C. Sociales</td><td>C. Sociales</td></tr>
+      <tr><td>Martes</td><td>Español</td><td>Español</td><td>Fund. Turismo</td><td></td><td>Fund. Turismo</td><td>Artes</td><td>Artes</td></tr>
+      <tr><td>Miércoles</td><td>Matemáticas</td><td>Matemáticas</td><td>Ed. Física</td><td></td><td>Ed. Física</td><td>C. Sociales</td><td>C. Sociales</td></tr>
+      <tr><td>Jueves</td><td>Español</td><td>Español</td><td>Español</td><td></td><td>Religión</td><td>C. Naturales</td><td>C. Naturales</td></tr>
+      <tr><td>Viernes</td><td>Portugués</td><td>Ética</td><td>Matemáticas</td><td></td><td>Matemáticas</td><td>TICS</td><td>TICS</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ===== PROFESOR ===== -->
+<div id="profe" class="panel">
+  <h2>Horario Profesor Pablo Dasilva – TICS</h2>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Día</th>
+        <th>1</th><th>2</th><th>3</th>
+        <th class="descanso">Descanso</th>
+        <th>4</th><th>5</th><th>6</th>
+      </tr>
+      <tr><td>Lunes</td><td></td><td></td><td>903</td><td></td><td>903</td><td>902</td><td>902</td></tr>
+      <tr><td>Martes</td><td>801</td><td>801</td><td>601</td><td></td><td>601</td><td></td><td></td></tr>
+      <tr><td>Miércoles</td><td>904</td><td>904</td><td>802</td><td></td><td>802</td><td>602</td><td>602</td></tr>
+      <tr><td>Jueves</td><td>705</td><td>705</td><td>803</td><td></td><td>803</td><td></td><td></td></tr>
+      <tr><td>Viernes</td><td>901</td><td>901</td><td></td><td></td><td></td><td>804</td><td>804</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ===== HORAS ===== -->
+<div id="horas" class="panel">
+  <h2>Horas Académicas Oficiales</h2>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Hora</th><th>Horario</th></tr>
+      <tr><td>Primera</td><td>6:30 – 7:25</td></tr>
+      <tr><td>Segunda</td><td>7:25 – 8:20</td></tr>
+      <tr><td>Tercera</td><td>8:20 – 9:15</td></tr>
+      <tr><td colspan="2"><strong>Descanso: 9:15 – 9:45</strong></td></tr>
+      <tr><td>Cuarta</td><td>9:45 – 10:40</td></tr>
+      <tr><td>Quinta</td><td>10:40 – 11:35</td></tr>
+      <tr><td>Sexta</td><td>11:35 – 12:30</td></tr>
+    </table>
+  </div>
+
+  <div class="note">
+    Desliza horizontalmente las tablas en el celular 📱
+  </div>
+</div>
+
+<script>
+  function showPanel(id, el){
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    el.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
